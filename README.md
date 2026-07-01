@@ -1,6 +1,12 @@
-# 🚀 AgentOps Control Tower (AI Agent 관제 대시보드)
+# 🚀 AI Agent 관제 대시보드
 
 > **여러 AI Agent와 LLM 모델의 정보 수집, 답변 생성·검증·수정 과정을 실시간으로 시각화하고 관리하는 Multi-Agent 실행 관제 대시보드입니다.**
+
+<img width="734" height="399" alt="520025088245406094 (4) png" src="https://github.com/user-attachments/assets/e33b9bed-a847-4ec1-9c7c-0d9ad0c16f9e" />
+<img width="736" height="552" alt="520025088245406094 (3) png" src="https://github.com/user-attachments/assets/b9f25626-cddb-4888-a84a-a460652221c9" />
+<img width="736" height="414" alt="520025088245406094" src="https://github.com/user-attachments/assets/0cc38b7f-184c-4712-82fa-1bf98efac567" />
+
+
 
 현재 LLM 서비스는 단일 챗봇을 넘어 Multi-Agent 구조로 빠르게 확장되고 있습니다. 본 프로젝트는 운영자 관점에서 복잡한 Agent의 실행 흐름을 한눈에 추적하고, 비용과 지연시간을 최적화하며, 실패한 단계를 디버깅 및 재실행할 수 있는 강력한 모니터링 환경을 제공합니다.
 
